@@ -1,0 +1,574 @@
+/* ================= GENERAL STYLING ================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #DDF7F0;
+  color: #172033;
+}
+
+button,
+input,
+select {
+  font-family: inherit;
+}
+
+/* ================= MAIN LAYOUT ================= */
+
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ================= SIDEBAR ================= */
+
+.sidebar {
+  width: 260px;
+  background-color: #0D9488;
+  color: white;
+  padding: 20px 15px;
+  position: fixed;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  margin-bottom: 35px;
+}
+
+.brand h3 {
+  font-size: 16px;
+}
+
+.brand small {
+  color: #a9bbdf;
+  font-size: 10px;
+}
+
+.menu-heading {
+  color: #a9bbdf;
+  font-size: 11px;
+  margin: 15px 10px;
+  letter-spacing: 1px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.menu-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 7px;
+  color: #dbeafe;
+  text-decoration: none;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.menu-link:hover {
+  background-color: #0D9488;
+}
+
+.menu-link.active {
+  background-color: #115E59;
+  color: #DDF7F0;
+}
+
+.sidebar-footer {
+  margin-top: 35px;
+  font-size: 11px;
+  color: #a9bbdf;
+  padding: 10px;
+}
+
+/* ================= MAIN CONTENT ================= */
+
+.main-content {
+  margin-left: 260px;
+  width: calc(100% - 260px);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar {
+  height: 85px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.navbar h2 {
+  font-size: 20px;
+  margin-top: 5px;
+}
+
+.navbar small {
+  color: #64748b;
+  font-size: 10px;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #f1f5f9;
+  padding: 10px;
+  border-radius: 7px;
+}
+
+.search-box input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 120px;
+}
+
+.admin-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.admin-profile strong,
+.admin-profile small {
+  display: block;
+}
+
+/* ================= PAGE CONTAINER ================= */
+
+.page-container {
+  padding: 30px;
+  flex: 1;
+}
+
+.page-header {
+  margin-bottom: 25px;
+}
+
+.page-header h1 {
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.page-header p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* ================= DASHBOARD CARDS ================= */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.stat-card {
+  background-color: white;
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #00000008;
+}
+
+.stat-card svg {
+  color: #3159a5;
+}
+
+.stat-card h2 {
+  font-size: 28px;
+  margin: 12px 0 5px;
+}
+
+.stat-card p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* ================= PANELS ================= */
+
+.panel {
+  background-color: white;
+  padding: 22px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px #00000008;
+}
+
+.panel h3 {
+  margin-bottom: 20px;
+}
+
+/* ================= DASHBOARD GRID ================= */
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.progress-item {
+  margin-bottom: 18px;
+}
+
+.progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-bottom: 7px;
+}
+
+.progress-bar {
+  height: 8px;
+  background-color: #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar div {
+  height: 100%;
+  background-color: #0D9488;
+  border-radius: 10px;
+}
+
+/* ================= TABLE ================= */
+
+.table-container {
+  background-color: white;
+  border-radius: 10px;
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 500px;
+}
+
+th {
+  background-color: #edf2fa;
+  color: #334155;
+  padding: 15px;
+  text-align: left;
+  font-size: 12px;
+}
+
+td {
+  padding: 14px 15px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 13px;
+}
+
+tr:hover {
+  background-color: #f8fafc;
+}
+
+/* ================= FORMS ================= */
+
+.form-card {
+  background-color: white;
+  padding: 22px;
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.form-card input,
+.form-card select,
+.settings-panel input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+  background-color: white;
+}
+
+.form-card input:focus,
+.form-card select:focus {
+  border-color: #3159a5;
+}
+
+.form-card label,
+.settings-panel label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ================= BUTTONS ================= */
+
+.primary-button,
+.secondary-button {
+  background-color: #0D9488;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.primary-button:hover {
+  background-color: #115E59
+  ;
+}
+
+.primary-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.secondary-button {
+  background-color: #e8efff;
+  color: #3159a5;
+}
+
+/* ================= SEMESTER CARDS ================= */
+
+.semester-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.semester-card {
+  background-color: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 25px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.semester-card svg {
+  color: #3159a5;
+}
+
+.semester-card h3 {
+  margin: 15px 0 8px;
+}
+
+.semester-card p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.semester-card:hover,
+.semester-card.selected {
+  border-color: #3159a5;
+  background-color: #edf3ff;
+}
+
+/* ================= FINAL RANKING ================= */
+
+.winner-card {
+  background: linear-gradient(120deg, #0D9488, #115E59);
+  color: white;
+  padding: 35px;
+  text-align: center;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.winner-card svg {
+  color: #ffd166;
+}
+
+.winner-card h3 {
+  margin: 15px 0;
+}
+
+.winner-card h1 {
+  margin: 12px 0;
+  font-size: 30px;
+}
+
+.winner-card h2 {
+  color: #ffd166;
+  font-size: 28px;
+}
+
+.winner-card p {
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+/* ================= REPORTS ================= */
+
+.report-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.report-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.report-card svg {
+  color: #3159a5;
+}
+
+/* ================= SETTINGS ================= */
+
+.settings-panel {
+  max-width: 750px;
+}
+
+.settings-panel input {
+  margin: 12px 0;
+}
+
+.settings-panel p {
+  margin: 12px 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.weight-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.weight-row label {
+  flex: 1;
+}
+
+.weight-row input {
+  width: 80px;
+}
+
+.success {
+  color: green !important;
+}
+
+.error {
+  color: red !important;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+  background-color: white;
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+  padding: 18px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+@media (max-width: 1000px) {
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .semester-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 700px) {
+
+  .sidebar {
+    width: 210px;
+  }
+
+  .main-content {
+    margin-left: 210px;
+    width: calc(100% - 210px);
+  }
+
+  .navbar {
+    padding: 15px;
+  }
+
+  .navbar-right .search-box {
+    display: none;
+  }
+
+  .page-container {
+    padding: 18px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-card,
+  .report-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+@media (max-width: 520px) {
+
+  .sidebar {
+    position: relative;
+    width: 100%;
+    height: auto;
+  }
+
+  .main-content {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .app-layout {
+    flex-direction: column;
+  }
+
+  .semester-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
