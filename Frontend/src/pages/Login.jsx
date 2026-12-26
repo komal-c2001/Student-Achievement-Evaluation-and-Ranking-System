@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Eye, EyeOff, GraduationCap } from "lucide-react";
@@ -68,13 +67,10 @@ function Login() {
       );
 
       // Navigate according to role
-      if (role === "ADMIN") {
+      if (role === "ADMIN" || role === "FACULTY") 
         navigate("/dashboard", { replace: true });
-      } else {
-        navigate("/faculty-dashboard", { replace: true });
-      }
-
-    } catch (err) {
+      } 
+     catch (err) {
       console.error("Login Error:", err);
 
       if (err.response?.status === 401) {
